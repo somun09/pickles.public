@@ -7,6 +7,7 @@ const BASE_FILTERS = [
   { key: 'all', label: '전체' },
   { key: 'winter', label: '겨울·자취템' },
   { key: 'life', label: '생활정보·상담' },
+  { key: 'biz', label: '업소용·판매' },
   { key: 'channel', label: '채널' },
 ];
 

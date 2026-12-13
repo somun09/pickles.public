@@ -1,6 +1,25 @@
 {
-  "updated": "2026-11-21",
+  "updated": "2026-12-13",
   "items": [
+    {
+      "id": "flugun-cordless-mist-sprayer",
+      "type": "product",
+      "active": true,
+      "order": 1,
+      "date": "2026-12-13",
+      "categoryKey": "biz",
+      "categoryLabel": "업소용·판매",
+      "tag": "직접 판매",
+      "title": "플루건 무선 살균소독기 · 1대 한정",
+      "summary": "조리실·매장 공간에 뿌리는 초미립자 분사 소독기 · 판매 문의는 상담 신청서로 받아요",
+      "price": "무선 32만~40만원대",
+      "priceNote": "국내 온라인 최저가 32만 2,600원(무선)·27만 2,600원(유선) · 12/13 확인",
+      "ctaLabel": "판매 문의하기",
+      "link": "https://docs.google.com/forms/d/e/1FAIpQLSekj0nH2VoULQ5BayYaJB5aUu8hZTshzfZLZiL-04ixzktVgw/viewform",
+      "image": "assets/flugun-cordless-mist-sprayer.jpg",
+      "imageAlt": "식당 조리대 위 흰색 무선 분사기에서 미세한 안개가 뿌려지는 모습",
+      "imageNote": "연출 이미지"
+    },
     {
       "id": "comet-urethane-weatherstrip-3m",
       "type": "product",
