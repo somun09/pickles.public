@@ -2,7 +2,7 @@
 
 `@pka0027` 의 링크 허브. 쿠팡 파트너스 추천템(겨울·자취템)과 재송동 생활정보·상담 링크(당근 비즈프로필, 상담 신청서), 블로그·X 채널을 한 화면에 모은 모바일 우선 정적 페이지. GitHub Pages로 서비스한다.
 
-- 페이지: https://somun09.github.io/Pickles/
+- 페이지: https://somun09.github.io/pickles.public/
 - 채널: X [@pka0027](https://x.com/pka0027) · 네이버 블로그 [부산스러운하루](https://blog.naver.com/minchansalad) · 당근 [온라인 마케터 생활정보(재송동)](https://www.daangn.com/kr/local-profile/%EC%98%A8%EB%9D%BC%EC%9D%B8-%EB%A7%88%EC%BC%80%ED%84%B0-%EC%83%9D%ED%99%9C%EC%A0%95%EB%B3%B4-w1e58ifivdph/)
 
 ## 구조
@@ -102,7 +102,7 @@ assets/      카드 썸네일 이미지
 
 ## 배포
 
-- 사이트: https://somun09.github.io/Pickles/ (GitHub Pages, HTTPS 강제, 소스 `gh-pages` / `/`)
+- 사이트: https://somun09.github.io/pickles.public/ (GitHub Pages, HTTPS 강제, 소스 `gh-pages` / `/`)
 - 작업 브랜치는 `main`, 배포 브랜치는 `gh-pages`. 2026-11-21 최초 배포 때 Pages 생성 API는 Pickle의 GitHub 연동 권한에 `pages=write` 가 없어 403이 났고, `gh-pages` 브랜치를 푸시하자 GitHub이 Pages를 자동 활성화해 배포됐다.
 
 일상 갱신:
@@ -119,3 +119,7 @@ git push origin main:gh-pages  # 배포 브랜치 동기화
 ## 고지
 
 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. (화면 하단 고정)
+
+## 주소 변경 이력
+
+- 2026-12-13: 저장소 이름이 `Pickles`에서 `pickles.public`으로 바뀌어 사이트 주소가 `https://somun09.github.io/pickles.public/` 가 됐다. 저장소 이름을 `Pickles` 로 되돌리면 `index.html`의 `og:url`·`og:image`·`canonical` 세 줄과 이 문서의 주소를 `https://somun09.github.io/Pickles/` 로 다시 바꾼다.
